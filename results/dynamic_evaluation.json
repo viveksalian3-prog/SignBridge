@@ -1,0 +1,101 @@
+{
+  "status": "evaluated",
+  "protocol": "Disjoint per-class train templates / held-out test recordings (~60/40 split)",
+  "samples_per_sign": {
+    "drink": 5,
+    "eat": 5,
+    "more": 6
+  },
+  "held_out_test_samples": 6,
+  "calibrated_threshold": 0.8643,
+  "raw_dtw": {
+    "correct": 4,
+    "incorrect": 0,
+    "unknown_rejected": 2,
+    "overall_accuracy": 0.6667
+  },
+  "fuzzy_dtw": {
+    "correct": 3,
+    "incorrect": 0,
+    "retry": 1,
+    "rejected": 2,
+    "unknown_or_retry_total": 3,
+    "accepted_accuracy": 1.0,
+    "overall_accuracy": 0.5
+  },
+  "avg_recognition_time_ms": 35.964,
+  "details": [
+    {
+      "file": "drink_20261220_180537_673.npz",
+      "true_label": "drink",
+      "dtw_matched": "UNKNOWN",
+      "dtw_best": "eat",
+      "dtw_distance": 2.1836,
+      "margin": 0.1874,
+      "quality": 1.0,
+      "fuzzy_decision": "REJECT",
+      "fuzzy_score": 17.12,
+      "time_ms": 30.635
+    },
+    {
+      "file": "drink_20261220_180543_281.npz",
+      "true_label": "drink",
+      "dtw_matched": "UNKNOWN",
+      "dtw_best": "eat",
+      "dtw_distance": 2.5168,
+      "margin": 0.1366,
+      "quality": 1.0,
+      "fuzzy_decision": "REJECT",
+      "fuzzy_score": 16.02,
+      "time_ms": 23.144
+    },
+    {
+      "file": "eat_20261220_173902_504.npz",
+      "true_label": "eat",
+      "dtw_matched": "eat",
+      "dtw_best": "eat",
+      "dtw_distance": 0.3358,
+      "margin": 0.5783,
+      "quality": 1.0,
+      "fuzzy_decision": "ACCEPT",
+      "fuzzy_score": 83.61,
+      "time_ms": 27.649
+    },
+    {
+      "file": "eat_20261220_173909_865.npz",
+      "true_label": "eat",
+      "dtw_matched": "eat",
+      "dtw_best": "eat",
+      "dtw_distance": 0.2476,
+      "margin": 0.7636,
+      "quality": 1.0,
+      "fuzzy_decision": "ACCEPT",
+      "fuzzy_score": 83.61,
+      "time_ms": 41.772
+    },
+    {
+      "file": "more_20261220_181138_675.npz",
+      "true_label": "more",
+      "dtw_matched": "more",
+      "dtw_best": "more",
+      "dtw_distance": 0.7472,
+      "margin": 2.0994,
+      "quality": 1.0,
+      "fuzzy_decision": "RETRY",
+      "fuzzy_score": 52.58,
+      "time_ms": 46.282
+    },
+    {
+      "file": "more_20261220_181147_073.npz",
+      "true_label": "more",
+      "dtw_matched": "more",
+      "dtw_best": "more",
+      "dtw_distance": 0.4888,
+      "margin": 2.5233,
+      "quality": 1.0,
+      "fuzzy_decision": "ACCEPT",
+      "fuzzy_score": 83.43,
+      "time_ms": 46.302
+    }
+  ]
+}

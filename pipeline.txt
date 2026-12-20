@@ -1,0 +1,35 @@
+1. Webcam Input
+Live video stream
+
+
+2. Hand Detection
+OpenCV + MediaPipe (21 landmarks)
+
+
+3. Feature Extraction
+42 coordinates + finger angles and distances
+
+
+
+4. Random Forest Classifier
+Existing trained model / retrained model
+
+
+
+5. Fuzzy Logic Inference Engine
+Membership functions + IF-THEN rules
+
+
+
+
+6. Temporal Stabilization
+Prevent duplicate and unstable predictions
+
+
+
+7. Sentence Builder
+Convert gestures into editable text
+
+
+8. Text-to-Speech
+Speak the generated message

@@ -1,0 +1,37 @@
+SignBridge/
+│
+├── data/
+│   ├── dislike.pickle
+│   ├── good_job.pickle
+│   ├── hi.pickle
+│   ├── luck.pickle
+│   ├── ok.pickle
+│   ├── peace.pickle
+│   ├── rock.pickle
+│   ├── hello.pickle
+│   └── looser.pickle
+│
+├── models/
+│   └── model.p
+│
+├── src/
+│   ├── collect_data.py
+│   ├── dataset.py
+│   ├── train_model.py
+│   ├── inference.py
+│   ├── fuzzy_engine.py
+│   ├── sentence_builder.py
+│   └── speech_engine.py
+│
+├── ui/
+│   └── app.py
+│
+├── results/
+│   ├── confusion_matrix.png
+│   └── evaluation.json
+│
+├── requirements.txt
+├── README.md
+├── .gitignore
+└── report/
+    └── SignBridge_Report.pdf

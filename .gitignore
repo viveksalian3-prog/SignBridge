@@ -1,0 +1,26 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches & artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary / scratch files
+*.log
+*.tmp
+temp_url.txt
+
+# Optional: Uncomment below if storing large datasets/models via Git LFS or external storage
+# data/*.pickle
+# models/*.p
